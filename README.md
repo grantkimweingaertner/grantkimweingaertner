@@ -1,4 +1,4 @@
-## Hi there 👋
+## I am currently a student at Purdue University
 
 <!--
 **grantkimweingaertner/grantkimweingaertner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
